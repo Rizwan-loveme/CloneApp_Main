@@ -1,2 +1,0 @@
-.class public interface abstract Lkp1;
-.super Ljava/lang/Object;

@@ -1,5 +1,0 @@
-.class public Landroidx/camera/core/internal/compat/quirk/SurfaceOrderQuirk;
-.super Ljava/lang/Object;
-
-# interfaces
-.implements Lur3;

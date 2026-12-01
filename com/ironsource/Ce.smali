@@ -1,7 +1,0 @@
-.class public interface abstract Lcom/ironsource/Ce;
-.super Ljava/lang/Object;
-
-
-# virtual methods
-.method public abstract a(Landroid/content/Context;)Z
-.end method

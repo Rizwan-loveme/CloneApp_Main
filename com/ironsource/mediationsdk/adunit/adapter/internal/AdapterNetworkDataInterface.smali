@@ -1,7 +1,0 @@
-.class public interface abstract Lcom/ironsource/mediationsdk/adunit/adapter/internal/AdapterNetworkDataInterface;
-.super Ljava/lang/Object;
-
-
-# virtual methods
-.method public abstract setNetworkData(Lcom/ironsource/mediationsdk/AdapterNetworkData;)V
-.end method

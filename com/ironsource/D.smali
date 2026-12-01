@@ -1,7 +1,0 @@
-.class public interface abstract Lcom/ironsource/D;
-.super Ljava/lang/Object;
-
-
-# virtual methods
-.method public abstract a(Lcom/ironsource/B;Lcom/ironsource/H;)Lcom/ironsource/A;
-.end method
