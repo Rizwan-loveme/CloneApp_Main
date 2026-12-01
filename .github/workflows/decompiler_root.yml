@@ -49,7 +49,8 @@ jobs:
       - name: Download baksmali
         run: |
           curl -L --fail --retry 3 -o "$W/baksmali.jar" \
-            "https://github.com/JesusFreke/smali/releases/download/v${BAKSMALI_VERSION}/baksmali-${BAKSMALI_VERSION}.jar"
+            "https://bitbucket.org/JesusFreke/smali/downloads/baksmali-${BAKSMALI_VERSION}.jar"
+          ls -lh "$W/baksmali.jar"
           java -jar "$W/baksmali.jar" --version || true
 
       - name: Apktool decode (res + manifest)
